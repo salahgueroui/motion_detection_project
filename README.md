@@ -6,7 +6,6 @@ A real-time motion detection application with both a GUI and CLI interface, buil
 
 - Real-time motion detection from webcam or video file
 - **GUI v2** — dark-themed desktop app with live preview, controls panel, and stats dashboard
-- **GUI v1** — lightweight Tkinter interface
 - **CLI** — headless mode with full argument control
 - Configurable Region of Interest (ROI)
 - Annotated video recording output
@@ -20,7 +19,6 @@ A real-time motion detection application with both a GUI and CLI interface, buil
 ```
 motion_detection_project/
 ├── app_gui_pro_v2.py     # GUI v2 — full-featured dark UI (recommended)
-├── app_gui.py            # GUI v1 — lightweight interface
 ├── main.py               # CLI entry point
 ├── requirements.txt      # Python dependencies
 ├── sample_videos/        # Test video files
@@ -78,12 +76,6 @@ pip install -r requirements.txt
 ```
 
 Features a live video canvas, sidebar controls for all parameters, real-time stats (FPS, motion boxes, area, event count), session timer, and output directory picker.
-
-### GUI v1
-
-```bash
-.venv\Scripts\python.exe app_gui.py
-```
 
 ### CLI
 
