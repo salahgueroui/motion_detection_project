@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Generated outputs — keep folder structure, ignore files
+outputs/*.mp4
+outputs/*.csv
+outputs/snapshots/*.jpg
+outputs/snapshots/*.jpeg
+outputs/snapshots/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
